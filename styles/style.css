@@ -1,0 +1,138 @@
+p {
+  font-family: sans-serif;
+  color: red;
+  
+}
+
+li {
+  background-color: rgb(47, 165, 255);
+  color: white;
+  border: 1px solid black;
+  margin-bottom: 5px;
+}
+
+
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 12px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: "Poppins";
+  background-color: rgb(142, 47, 0);
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-size: 60px;
+  text-align: center;
+  padding: 0 10px 10px 10px;
+  background-color: white;
+  text-shadow: 3px 3px 2px blueviolet;
+}
+
+h2, h3, h4 {
+  margin: 0;
+  font-size: 40px;
+  text-align: center;
+  padding: 0 5px 5px 5px;
+  background-color: rgb(136, 136, 136);
+  color: rgb(59, 8, 8);
+  
+}
+
+h2 {
+  background-color: aquamarine;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+body {
+  width: 1000px;
+  margin: 0 auto;
+  background-color: #c09c6bc1;
+  padding: 0 20px 20px 20px;
+  border: 5px solid black;
+  background-image: url("../images/vol.jpg");
+}
+
+img {
+  size: 50px;
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.done {
+  color: darkseagreen;
+  text-decoration: line-through solid black 2px;
+}
+
+.skibidi {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+video, audio {
+  display: block;
+  margin: 0 auto;
+}
+
+
+table {
+  border-collapse: collapse;
+  border: 2px solid rgb(200 200 200);
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+td,
+th {
+  border: 1px solid rgb(190 190 190);
+  padding: 10px 20px;
+}
+
+th {
+  background-color: rgb(123, 96, 96);
+}
+
+td {
+  text-align: center;
+}
+
+tr:nth-child(even) td {
+  background-color: rgb(137, 105, 105);
+}
+
+tr:nth-child(odd) td {
+  background-color: rgb(135, 101, 101);
+}
+
+caption {
+  padding: 10px;
+}
+
+.column-background {
+  background-color: #97db9a;
+}
+
+.column-fixed-width {
+  width: 40px;
+}
+
+.column-background-border {
+  background-color: #dcc48e;
+  border: 4px solid #c1437a;
+}
+
+
+tbody {
+  font-size: 95%;
+  font-style: italic;
+}
+
+tfoot {
+  font-weight: bold;
+}
